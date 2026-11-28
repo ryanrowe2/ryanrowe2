@@ -6,15 +6,15 @@
 
 Thousand Oaks, CA · [LinkedIn](https://www.linkedin.com/in/roweboatlabs/) · [Email](mailto:roweryan22@gmail.com)
 
-I build reliable backend applications, recommendation systems, and infrastructure automation. My experience spans software deployment, data engineering, technical troubleshooting, and engineering leadership.
+I build reliable backend applications, recommendation systems, and infrastructure automation. My experience spans software deployment, data engineering, systems troubleshooting, and engineering leadership.
 
 **Selected work**
 
 - **Software engineering:** Independently built and deployed Palate Pal using Flask, PostgreSQL and AWS EC2, integrating form submissions, SQL-based recommendations, AI-generated explanations and automated email delivery.
-- **Infrastructure automation:** Developed monitoring and integrity diagnostics and resolved WordPress, Elementor and email infrastructure issues.
+- **Infrastructure automation:** Developed multi-site monitoring and integrity diagnostics while resolving WordPress, Elementor and email infrastructure issues.
 - **Engineering leadership:** Defined product requirements, designed system architecture and coordinated four engineers to deliver an AI classroom application MVP.
 
-Explore the projects below for implementation, architecture, demonstrations and reproducible testing. Public reference implementations use synthetic data to preserve employer confidentiality.
+Explore the projects below for source code, system architecture and demonstrations. Public reference implementations use synthetic data to preserve employer confidentiality.
 
 ## Software Engineering Projects
 
@@ -35,10 +35,10 @@ Explore the projects below for implementation, architecture, demonstrations and 
 
 | Area | Technologies & Competencies |
 |---|---|
-| **Software Engineering** | Python, C/C++, PHP, SQL, Flask, REST APIs, webhooks, Git, CI/CD, automated testing |
+| **Software Engineering** | Python, C, C++, PHP, SQL, Flask, REST APIs, webhooks, Git, CI/CD, automated testing |
 | **Data Engineering & Analysis** | PostgreSQL, SQLite, pandas, NumPy, ETL, data validation, statistical modeling, machine learning, numerical optimization |
 | **Infrastructure & IT** | AWS EC2, Microsoft Exchange, Google Workspace, Apple Mail, WordPress, Elementor, DNS, HTTP/HTTPS, SPF, DKIM, DMARC, cron |
-| **Engineering Leadership** | System architecture, MVP scoping, requirements engineering, sprint planning, acceptance criteria, technical documentation, stakeholder communication, workflow validation, issue resolution |
+| **Engineering Leadership** | System architecture, MVP scoping, requirements engineering, sprint planning, acceptance criteria, technical documentation, stakeholder communication |
 
 ## Professional Experience
 
