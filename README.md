@@ -21,15 +21,15 @@ Explore the projects below for source code, system architecture and demonstratio
 | Project | Description |
 |---|---|
 | [Coffee Atlas](https://github.com/ryanrowe2/coffee-recommendation-prototype) | Full-stack coffee recommendation application built with Flask and SQLite, matching customer preferences to products through explainable ranking algorithms. |
-| [Palate Pal](https://github.com/ryanrowe2/restaurant-wine-recommendation-reference) | Restaurant wine recommendation reference integrating venue-specific catalogs, AI-driven product selection and automated email delivery. |
+| [Palate Pal](https://github.com/ryanrowe2/restaurant-wine-recommendation-reference) | Full-stack restaurant wine recommendation reference with venue-specific catalogs, catalog-constrained AI selection and automated email delivery. |
 | [Multi-Site Reliability Monitoring](https://github.com/ryanrowe2/multi-site-reliability-monitoring) | PHP infrastructure monitoring system that detects website failures, tracks incident lifecycles and automates WordPress integrity diagnostics. |
-| [Probabilistic Stock Trading AI](https://github.com/ryanrowe2/StockTradingAI-Project) | Quantitative research system investigating stock price prediction and trading strategies using Bayesian networks, hidden Markov models and reinforcement learning. |
-| [MNIST Logistic Optimization](https://github.com/ryanrowe2/mnist-logistic-optimization) | From-scratch implementation of logistic regression and numerical optimization algorithms for handwritten digit classification using NumPy. |
+| [Probabilistic Stock Trading AI](https://github.com/ryanrowe2/StockTradingAI-Project) | Interactive quantitative research laboratory for historical equity prediction, Gaussian hidden Markov models, Q-learning and chronological evaluation. |
+| [MNIST Logistic Optimization](https://github.com/ryanrowe2/mnist-logistic-optimization) | Interactive NumPy research laboratory for from-scratch binary digit classification, logistic regression and first-order numerical optimization. |
 | [SHA-256 Candidate Verification](https://github.com/ryanrowe2/pa2-hashing-and-passwords) | C11/OpenSSL application for cryptographic hash matching, bounded input processing and defensive error handling. |
 
 ## Architecture and Engineering Leadership
 
-[**AI Classroom Assistant**](https://github.com/ryanrowe2/ai-classroom-assistant-architecture) — Led product definition, system architecture and a four-engineer development team to deliver an AI-powered educational platform for classroom management, course-specific tutoring and interactive concept learning.
+[**AI Classroom Assistant**](https://github.com/ryanrowe2/ai-classroom-assistant-architecture) — Architecture case study and interactive specification explorer documenting my product definition, system design and leadership of four engineers delivering an AI-assisted classroom MVP.
 
 ## Technical Capabilities
 
