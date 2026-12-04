@@ -23,8 +23,8 @@ Explore the projects below for source code, system architecture and demonstratio
 | [Coffee Atlas](https://github.com/ryanrowe2/coffee-recommendation-prototype) | Full-stack coffee recommendation application built with Flask and SQLite, matching customer preferences to products through explainable ranking algorithms. |
 | [Palate Pal](https://github.com/ryanrowe2/restaurant-wine-recommendation-reference) | Full-stack restaurant wine recommendation reference with venue-specific catalogs, catalog-constrained AI selection and automated email delivery. |
 | [Multi-Site Reliability Monitoring](https://github.com/ryanrowe2/multi-site-reliability-monitoring) | PHP infrastructure monitoring system that detects website failures, tracks incident lifecycles and automates WordPress integrity diagnostics. |
-| [Probabilistic Stock Trading AI](https://github.com/ryanrowe2/StockTradingAI-Project) | Interactive quantitative research laboratory for historical equity prediction, Gaussian hidden Markov models, Q-learning and chronological evaluation. |
-| [MNIST Logistic Optimization](https://github.com/ryanrowe2/mnist-logistic-optimization) | Interactive NumPy research laboratory for from-scratch binary digit classification, logistic regression and first-order numerical optimization. |
+| [Probabilistic Stock Trading AI](https://github.com/ryanrowe2/StockTradingAI-Project) | Interactive quantitative research application for historical equity prediction, Gaussian hidden Markov models, Q-learning and chronological evaluation. |
+| [MNIST Logistic Optimization](https://github.com/ryanrowe2/mnist-logistic-optimization) | Interactive numerical optimization application built with NumPy for from-scratch binary digit classification, logistic regression and first-order numerical optimization. |
 | [SHA-256 Candidate Verification](https://github.com/ryanrowe2/pa2-hashing-and-passwords) | C11/OpenSSL hash verification with bounded input processing, defensive error handling and an interactive SHA-256 educational lab. |
 
 ## Architecture and Engineering Leadership
