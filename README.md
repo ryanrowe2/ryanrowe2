@@ -18,18 +18,20 @@ Explore the projects below for source code, system architecture and demonstratio
 
 ## Software Engineering Projects
 
-| Project | Description |
+| Preview | Project |
 |---|---|
-| [Coffee Atlas](https://github.com/ryanrowe2/coffee-atlas) | Full-stack coffee recommendation application built with Flask and SQLite, matching customer preferences to products through explainable ranking algorithms. |
-| [Palate Pal](https://github.com/ryanrowe2/restaurant-wine-recommendation) | Full-stack restaurant wine recommendation reference with venue-specific catalogs, catalog-constrained AI selection and automated email delivery. |
-| [Fleetwatch](https://github.com/ryanrowe2/fleetwatch) | PHP infrastructure monitoring system that detects website failures, tracks incident lifecycles and automates WordPress integrity diagnostics. |
-| [Markov](https://github.com/ryanrowe2/markov) | Interactive quantitative research application for historical equity prediction, Gaussian hidden Markov models, Q-learning and chronological evaluation. |
-| [Gradient](https://github.com/ryanrowe2/gradient) | Interactive numerical optimization application built with NumPy for from-scratch binary digit classification, logistic regression and first-order numerical optimization. |
-| [SHA-256 Lab](https://github.com/ryanrowe2/sha256-lab) | C11/OpenSSL hash verification with bounded input processing, defensive error handling and an interactive SHA-256 educational lab. |
+| <a href="https://github.com/ryanrowe2/coffee-atlas"><img src="https://raw.githubusercontent.com/ryanrowe2/coffee-atlas/fc009377de3137f9f55bde5ba123122e9819e2a2/docs/screenshots/recommendations-desktop.png" width="320" alt="Coffee Atlas personalized coffee shortlist"></a> | **[Coffee Atlas](https://github.com/ryanrowe2/coffee-atlas)**<br>Full-stack coffee recommendation application built with Flask and SQLite, matching customer preferences to products through explainable ranking algorithms. |
+| <a href="https://github.com/ryanrowe2/restaurant-wine-recommendation"><img src="https://raw.githubusercontent.com/ryanrowe2/restaurant-wine-recommendation/90a5e6a67fd8e7afe318c7aaaafacb4980d3cd76/docs/screenshots/recommendation-demo.png" width="320" alt="Palate Pal personalized wine recommendations"></a> | **[Palate Pal](https://github.com/ryanrowe2/restaurant-wine-recommendation)**<br>Full-stack restaurant wine recommendation reference with venue-specific catalogs, catalog-constrained AI selection and automated email delivery. |
+| <a href="https://github.com/ryanrowe2/fleetwatch"><img src="https://raw.githubusercontent.com/ryanrowe2/fleetwatch/b82126380d9d11e28666dfeeb1573cd3d2886c7c/docs/screenshots/dashboard-uptime.png" width="320" alt="Fleetwatch website reliability dashboard"></a> | **[Fleetwatch](https://github.com/ryanrowe2/fleetwatch)**<br>PHP infrastructure monitoring system that detects website failures, tracks incident lifecycles and automates WordPress integrity diagnostics. |
+| <a href="https://github.com/ryanrowe2/markov"><img src="https://raw.githubusercontent.com/ryanrowe2/markov/5a322c7e74415985297eafaa3314425c03f97319/docs/screenshots/markov-market-explorer.png" width="320" alt="Markov market explorer with price and technical indicators"></a> | **[Markov](https://github.com/ryanrowe2/markov)**<br>Interactive quantitative research application for historical equity prediction, Gaussian hidden Markov models, Q-learning and chronological evaluation. |
+| <a href="https://github.com/ryanrowe2/gradient"><img src="https://raw.githubusercontent.com/ryanrowe2/gradient/402ee3f1b2829fa19eff53a56e32e7bcdee9d9d1/figures/screenshots/gradient-inference.png" width="320" alt="Gradient handwritten digit recognition"></a> | **[Gradient](https://github.com/ryanrowe2/gradient)**<br>Interactive numerical optimization application built with NumPy for from-scratch binary digit classification, logistic regression and first-order numerical optimization. |
+| <a href="https://github.com/ryanrowe2/sha256-lab"><img src="https://raw.githubusercontent.com/ryanrowe2/sha256-lab/b70cb862e8d7748226de6f446e152611ec897fef/docs/screenshots/digest-explorer.png" width="320" alt="SHA-256 digest and bit difference comparison"></a> | **[SHA-256 Lab](https://github.com/ryanrowe2/sha256-lab)**<br>C11/OpenSSL hash verification with bounded input processing, defensive error handling and an interactive SHA-256 educational lab. |
 
 ## Architecture and Engineering Leadership
 
-[**AI Classroom Assistant**](https://github.com/ryanrowe2/ai-classroom-architecture) — Architecture case study and interactive specification explorer documenting my product definition, system design and leadership of four engineers delivering an AI-assisted classroom MVP.
+| Preview | Project |
+|---|---|
+| <a href="https://github.com/ryanrowe2/ai-classroom-architecture"><img src="https://raw.githubusercontent.com/ryanrowe2/ai-classroom-architecture/7ece5e4286fb67e3272a010798296a2400b8cbbf/docs/screenshots/journey-desktop.png" width="320" alt="AI Classroom Assistant specification explorer with illustrative Calculus I practice feedback"></a> | **[AI Classroom Assistant](https://github.com/ryanrowe2/ai-classroom-architecture)**<br>Architecture case study and interactive specification explorer documenting my product definition, system design and leadership of four engineers delivering an AI-assisted classroom MVP. |
 
 ## Technical Capabilities
 
