@@ -47,12 +47,17 @@ Explore the projects below for source code, system architecture and demonstratio
 **Technology Consultant — California Machinery Movers**  
 September 2026 – Present
 
-Infrastructure automation, website and email administration, automated diagnostics and technical support.
+Restored access to approximately **64,000 Microsoft Exchange messages**, developed PHP-based monitoring for **128 domains** and implemented integrity diagnostics across **31 WordPress sites**. Manage website, email and domain infrastructure.
 
-**Software Engineer — Anvillent**  
+**Software Engineer — Palate Pal**  
+July 2024 – August 2026
+
+Independently built, tested and deployed a restaurant wine recommendation platform using Python, Flask, PostgreSQL and AWS EC2. Developed data ingestion, SQL-based matching, GPT-4 integration and automated email delivery.
+
+**Operations Coordinator / Software Engineer — Anvillent**  
 July 2024 – December 2025
 
-Backend development, recommendation systems, data engineering, system architecture and engineering leadership.
+Defined construction-management application requirements, designed AI Classroom Assistant architecture and coordinated four distributed engineers through a six-week delivery plan.
 
 **Lead STEM Tutor — Moorpark College**  
 December 2021 – December 2025
